@@ -1,9 +1,14 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://theflipfixer.com/",
+      "statusCode": 308
+    },
+    {
       "source": "/:path*",
-      "destination": "https://www.theflipfixer.com/estimator",
-      "permanent": false
+      "destination": "https://theflipfixer.com/:path*",
+      "statusCode": 308
     }
   ]
 }
